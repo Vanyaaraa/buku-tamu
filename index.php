@@ -1,0 +1,30 @@
+<!doctype html>
+<html van="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Buku Tamu </title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+ <h1>Buku Tamu </h1>
+ <p>Silakan isi formulir di bawah ini</p>
+ <form action="proses.php" method="post">
+
+<label for="nama">Nama Lengkap</label>
+ <input id="nama" name="nama" type="text"
+ required maxlength="80">
+ <label for="email">Email</label>
+ <input id="email" name="email" type="email"
+ required maxlength="120">
+ <label for="pesan">Pesan </label>
+ <textarea id="pesan" name="pesan" rows="5"
+ required maxlength="500"></textarea>
+
+ <button type="submit">Kirim</button>
+ </form>
+</main>
+</body>
+</html>
+
