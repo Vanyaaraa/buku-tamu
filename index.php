@@ -1,18 +1,18 @@
 <!doctype html>
-<html van="id">
+<html lang="id">
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
- <title>Buku Tamu Kampus</title>
+ <title>Buku Tamu </title>
  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
- <h1>Buku Tamu Kampus</h1>
- <p>Semua kolom wajib diisi. Data tidak disimpan permanen.</p>
+ <h1>Buku Tamu </h1>
+ <p>Silakan isi formulir di bawah ini</p>
  <form action="proses.php" method="post">
-  
- <label for="nama">Nama</label>
+
+<label for="nama">Nama</label>
  <input id="nama" name="nama" type="text"
  required maxlength="80">
  <label for="email">Email</label>
@@ -27,3 +27,4 @@
 </main>
 </body>
 </html>
+
